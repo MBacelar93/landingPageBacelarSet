@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="imagens/favicon-32x32.png">
+
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Enviado!</title>
+
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+    :root {
+      --primary-font: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --secondary-font: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      ;
+      --text-color: #4f6c8d;
+      --primary-color: #151d2f;
+      --secondary-color: #274f82;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    div.botao {
+      display: flex;
+      justify-content: center;
+
+    }
+
+    body {
+      position: relative;
+      background-image: url('../imagens/bg-grey.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    main {
+      margin-top: 200px;
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+      justify-content: center;
+    }
+
+
+    h1 {
+      text-align: center;
+      color: var(--primary-color);
+      font-family: var(--primary-font);
+      font-size: 2em;
+      text-shadow: 0.5px 2px 3px rgba(0, 0, 0, 0.205);
+      text-transform: uppercase;
+
+    }
+
+    h2 {
+      padding-top: 5px;
+      padding-bottom: 20px;
+      text-align: center;
+      color: var(--secondary-color);
+      font-family: var(--secondary-font);
+      font-weight: 600;
+      font-size: 1.2em;
+      text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.103);
+    }
+
+    a {
+      text-decoration: none;
+      background-color: var(--secondary-color);
+      color: aliceblue;
+      padding: 10px;
+      font-family: var(--secondary-font);
+      font-weight: 400;
+      appearance: none;
+      border: none;
+      box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.205);
+      transition: background-color .3s ease, color .3s ease;
+      font-size: 0.8em;
+
+
+    }
+
+    a:hover {
+      background-color: var(--text-color);
+    }
+  </style>
+
+</head>
+
+<body>
+  <main>
+    <div class="mensagem">
+      <h1>E-mail enviado ✅</h1>
+      <p id="msg"></p>
+      <h2>Você será redirecionado em instantes...</h2>
+    </div>
+    <div class="botao">
+      <a href="index.html">Voltar agora</a>
+    </div>
+  </main>
+
+  <script>
+
+    setTimeout(() => {
+      window.location.href = "index.html";
+    }, 10000);
+  </script>
+</body>
+
+</html>
